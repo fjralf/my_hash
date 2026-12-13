@@ -1,4 +1,4 @@
-# my_hash
+# my_hash64
 
 ## Quick Start
 
